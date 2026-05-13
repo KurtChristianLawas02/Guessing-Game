@@ -1,0 +1,28 @@
+{
+  "name": "gaming-platform",
+  "version": "1.0.0",
+  "description": "Premium online gaming platform with real-time multiplayer games",
+  "type": "module",
+  "main": "backend/src/index.js",
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm run dev\"",
+    "build": "cd backend && npm run build && cd ../frontend && npm run build",
+    "start": "cd backend && npm start"
+  },
+  "keywords": [
+    "gaming",
+    "platform",
+    "online",
+    "real-time",
+    "multiplayer",
+    "react",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
